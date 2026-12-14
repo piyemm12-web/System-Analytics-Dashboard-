@@ -1,9 +1,5 @@
 # System Analytics Dashboard (`sysmon`)
 
-[![Go](https://img.shields.io/badge/Go-1.22+-00ADD8?style=flat&logo=go)](https://golang.org)
-[![React](https://img.shields.io/badge/React-18-61DAFB?style=flat&logo=react)](https://reactjs.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat&logo=typescript)](https://www.typescriptlang.org)
-[![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=flat&logo=vite)](https://vitejs.dev)
 
 A real-time, low-overhead system telemetry dashboard built to monitor, analyze, and visualize host infrastructure performance. The application couples a high-performance **Go** kernel with a responsive **React & TypeScript** frontend to deliver live hardware metrics, process distributions, and historical trends with minimal CPU footprint.
 
@@ -171,7 +167,7 @@ go run ./cmd/server/main.go
 
 The telemetry kernel will start on port `8080`:
 ```text
-🚀 Modular Telemetry Kernel online mapping infrastructure to port :8080
+Modular Telemetry Kernel online mapping infrastructure to port :8080
 ```
 
 > **Verify backend:** Visit `http://localhost:8080/health` or `http://localhost:8080/api/stats` in your browser.
